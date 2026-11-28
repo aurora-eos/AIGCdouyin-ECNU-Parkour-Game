@@ -1,0 +1,12 @@
+*.bak
+*.log
+*.tmp
+.env
+.env.*
+.creator/
+ai-sessions/
+__pycache__/
+node_modules/
+package/
+.DS_Store
+Thumbs.db
